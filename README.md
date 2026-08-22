@@ -1,4 +1,4 @@
-# 🎯 ToneQuest — AI-Powered Tone Translator
+# 🎯 Tone-Translator — AI-Powered Tone Translator
 
 > Transform the way you communicate. ToneQuest uses AI and NLP to rewrite casual or unpolished text into context-aware, professional communication while preserving the original intent.
 
