@@ -8,7 +8,7 @@
 
 Instead of simply paraphrasing a sentence, ToneQuest analyzes the **semantic intent and context** of the input and generates an appropriate version based on the selected communication style.
 
-Whether you're writing a professional email, communicating with a client, preparing a persuasive message, or responding empathetically, ToneQuest helps you communicate more effectively.
+Whether you're writing a professional email, communicating with a client, preparing a persuasive message, or responding empathetically, ToneQuest helps you communicate more effectively
 
 ---
 
